@@ -157,6 +157,7 @@ h2 {
 
 /* Peças de rádio */
 .radio { background: var(--papel-2); }
+.jingles .audio { background: var(--papel-2); }
 .audios {
   list-style: none; margin: 0; padding: 0;
   display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); gap: 20px;
