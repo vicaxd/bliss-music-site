@@ -148,6 +148,8 @@ h2 {
 }
 .play:hover::after, .play:focus-visible::after { transform: scale(1.12); }
 .mais { margin: 40px 0 0; font-weight: 600; }
+.ver-mais { display: block; margin: 48px auto 0; }
+.ver-mais[hidden] { display: none; }
 
 @media (max-width: 900px) {
   .obras { grid-template-columns: repeat(2, minmax(0, 1fr)); }

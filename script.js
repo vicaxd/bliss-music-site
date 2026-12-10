@@ -61,6 +61,21 @@ dialog.querySelector('.fechar').addEventListener('click', fechar);
 dialog.addEventListener('click', (e) => { if (e.target === dialog) fechar(); });
 dialog.addEventListener('close', () => { quadro.innerHTML = ''; });
 
+// ---------- "Ver mais" nos Trabalhos ----------
+// Mostra o destaque + 12 filmes; o resto aparece ao clicar. Sem JS, tudo aparece.
+const obras = [...document.querySelectorAll('.obras > .obra')];
+const verMais = document.querySelector('.ver-mais');
+const visiveis = 13;
+if (verMais && obras.length > visiveis) {
+  obras.slice(visiveis).forEach((li) => { li.hidden = true; });
+  verMais.hidden = false;
+  verMais.addEventListener('click', () => {
+    obras.slice(visiveis).forEach((li) => { li.hidden = false; });
+    verMais.hidden = true;
+    obras[visiveis].querySelector('.play').focus();
+  });
+}
+
 // ---------- Peças de rádio (player de áudio) ----------
 // Cada peça tem uma onda decorativa; as barras ficam laranja conforme o áudio toca.
 // Um range invisível por cima da onda permite avançar/voltar (mouse, toque e teclado).
